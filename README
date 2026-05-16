@@ -1,0 +1,83 @@
+# 🚀 NovaTech — Plataforma Empresarial Inteligente
+
+NovaTech es una aplicación web interactiva desarrollada con HTML, CSS y JavaScript Vanilla.  
+El proyecto simula una empresa tecnológica moderna con un portal dinámico de gestión de clientes, formularios inteligentes y una interfaz responsive enfocada en experiencia de usuario y buenas prácticas frontend.
+
+---
+
+# ✨ Características Principales
+
+## 👥 Gestión dinámica de clientes
+- Registro de clientes mediante formulario
+- Eliminación de clientes
+- Edición de correos electrónicos
+- Buscador dinámico en tiempo real
+- Contador automático de clientes
+
+---
+
+## ✅ Validaciones Avanzadas
+- Campos obligatorios
+- Validación de correos electrónicos mediante expresiones regulares
+- Verificación de datos vacíos con `.trim()`
+- Mensajes visuales mediante toast notifications
+
+---
+
+## 🔒 Seguridad y Buenas Prácticas
+- Sanitización y control de entradas
+- Validación semántica de formularios
+- Prevención básica de vulnerabilidades XSS
+- Organización modular del código JavaScript
+
+---
+
+## 🎨 UI / UX Moderna
+- Diseño responsive
+- Estilo startup tecnológica
+- Glassmorphism y tarjetas modernas
+- Animaciones suaves
+- Microinteracciones visuales
+- Toast notifications animadas
+- Diseño adaptado para dispositivos móviles
+
+---
+
+# 🧠 Uso de Inteligencia Artificial
+
+Durante el desarrollo del proyecto se utilizó Inteligencia Artificial como apoyo para:
+
+- Refactorización del código
+- Optimización de diseño frontend
+- Validación de formularios
+- Mejora de experiencia de usuario
+- Organización de funciones reutilizables
+- Identificación de errores frontend
+- Mejora visual y responsive
+
+Más detalles disponibles en:
+
+📄 `USO_IA.md`
+
+---
+
+# 🛠 Tecnologías Utilizadas
+
+- HTML5
+- CSS3
+- JavaScript Vanilla
+- Responsive Design
+- UI/UX Design
+- Inteligencia Artificial Generativa
+
+---
+
+# 📂 Estructura del Proyecto
+
+```text
+/proyecto
+│── index.html
+│── style.css
+│── scrip.js
+│── README.md
+│── USO_IA.md

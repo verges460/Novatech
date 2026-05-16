@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaTech — Empresa Digital</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+
+  <a class="nav-logo" href="#">
+    ✦ Nova<span>Tech</span>
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="#inicio">Inicio</a></li>
+    <li><a href="#servicios">Servicios</a></li>
+    <li><a href="#proyectos">Proyectos</a></li>
+    <li><a href="#clientes">Clientes</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul>
+
+  <button class="nav-btn">
+    Contactar
+  </button>
+
+</nav>
+
+<section id="inicio">
+
+  <div class="hero-glow"></div>
+
+  <div class="hero-badge">
+    🚀 Empresa Digital · Chile
+  </div>
+
+  <h1>
+    Creamos software<br>
+    para empresas del <span>futuro</span>
+  </h1>
+
+  <p>
+    Desarrollo web, automatización, aplicaciones móviles y soluciones cloud modernas.
+  </p>
+
+  <div class="hero-buttons">
+    <a href="#proyectos" class="btn-primary">Ver Proyectos</a>
+    <a href="#clientes" class="btn-secondary">Portal Clientes</a>
+  </div>
+
+</section>
+
+<section id="servicios">
+
+  <div class="section-tag">SERVICIOS</div>
+  <h2 class="section-title">¿Qué hacemos?</h2>
+
+  <div class="services-grid">
+
+    <div class="service-card">
+      <div class="service-icon">💻</div>
+      <h3>Desarrollo Web</h3>
+      <p>Sistemas modernos desarrollados con React y Node.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">📱</div>
+      <h3>Apps Móviles</h3>
+      <p>Aplicaciones Android y iOS modernas.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">☁️</div>
+      <h3>Cloud</h3>
+      <p>Infraestructura escalable y segura.</p>
+    </div>
+
+  </div>
+
+</section>
+
+<section id="clientes">
+
+  <div class="section-tag">CLIENTES</div>
+  <h2 class="section-title">Portal de Clientes</h2>
+
+  <div class="clients-layout">
+
+    <div class="client-form-card">
+
+      <h3>Nuevo Cliente</h3>
+
+      <div class="form-group">
+        <label>Nombre</label>
+        <input type="text" id="inp-name" placeholder="Juan Pérez">
+      </div>
+
+      <div class="form-group">
+        <label>Correo electrónico</label>
+        <input type="email" id="inp-email" placeholder="correo@empresa.cl">
+      </div>
+
+      <div class="form-group">
+        <label>Tipo Cliente</label>
+
+        <select id="inp-type">
+          <option value="">Seleccione</option>
+          <option value="empresa">Empresa</option>
+          <option value="personal">Personal</option>
+          <option value="freelance">Freelance</option>
+        </select>
+      </div>
+
+      <button class="btn-add" onclick="addClient()">
+        + Agregar Cliente
+      </button>
+
+    </div>
+
+    <div class="client-list-card">
+
+      <div class="list-top">
+        <h3>Clientes registrados</h3>
+        <span id="count-badge">0 clientes</span>
+      </div>
+
+      <div class="search-box">
+        🔎
+        <input
+          type="text"
+          id="search-input"
+          placeholder="Buscar cliente"
+          oninput="renderList()"
+        >
+      </div>
+
+      <div id="clients-table" class="clients-table">
+
+        <div class="empty-state">
+          <div class="empty-icon">👥</div>
+          <p>No hay clientes registrados</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section id="contacto">
+
+  <div class="section-tag">CONTACTO</div>
+  <h2 class="section-title">Hablemos</h2>
+
+  <div class="contact-box">
+
+    <input type="text" id="c-name" placeholder="Tu nombre">
+
+    <input type="email" id="c-email" placeholder="Tu correo">
+
+    <textarea id="c-msg" placeholder="Escribe tu mensaje..."></textarea>
+
+    <button class="btn-send" onclick="sendMsg()">
+      Enviar Mensaje
+    </button>
+
+    <div class="contact-success" id="contact-success">
+      ✓ Mensaje enviado correctamente
+    </div>
+
+  </div>
+
+</section>
+
+<footer>
+  © 2026 NovaTech
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script src="scrip.js"></script>
+
+</body>
+</html>
